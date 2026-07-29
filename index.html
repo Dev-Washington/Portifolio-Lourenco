@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Washington Lourenço | Portfolio</title>
+    <meta name="description"
+        content="Portfolio de Washington Lourenço da Silva Filho - Desenvolvedor Full Stack especializado em experiências digitais de alta performance.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Outfit:wght@900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-i18n-lang="pt">
+    <!-- Navegação Principal -->
+    <nav class="main-nav" id="main-nav">
+        <a href="#home" class="nav-link active" data-i18n="nav_home">Início</a>
+        <a href="#experience" class="nav-link" data-i18n="nav_experience">Experi&ecirc;ncias</a>
+        <a href="#work" class="nav-link" data-i18n="nav_work">Projetos</a>
+        <a href="#formation" class="nav-link" data-i18n="nav_formation">Formação</a>
+        <a href="#contact" class="nav-link" data-i18n="nav_contact">Contato</a>
+    </nav>
+
+    <!-- Botão de Alterar Idioma (Topo Direito) -->
+    <button class="lang-trigger" onclick="openLanguageSelector()" data-i18n="label_lang">Idioma</button>
+
+    <!-- Botão Voltar ao Topo -->
+    <button class="back-to-top" id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})"
+        title="Voltar ao topo">
+        &#8593;
+    </button>
+
+    <main class="container content-hidden">
+        <!-- Main Section: Hero -->
+        <section id="home">
+            <div class="hero-layout">
+
+                <div class="hero-content">
+                    <h1 style="font-size: clamp(3.2rem, 10vw, 7rem); margin-bottom: 1rem;">
+                        Washington<br>
+                        <span
+                            style="color: rgba(255,255,255,0.1); -webkit-text-stroke: 1.5px var(--stellar-white);">Lourenço</span>
+                    </h1>
+                    <div data-i18n="hero_title_sub" class="hero-subtitle">
+                        Analista e Desenvolvedor em Formação
+                    </div>
+                    <p data-i18n="hero_summary" class="hero-summary">
+                        Desenvolvedor de Software em formação, com foco na criação de aplicações web, aplicações mobile e plataformas SaaS que simplificam processos e melhoram a vida das pessoas. Acredito que a tecnologia deve resolver problemas reais, por isso busco desenvolver soluções escaláveis, intuitivas e orientadas à experiência do usuário, combinando inovação, automação e desenvolvimento de alto desempenho.
+                    </p>
+                    <a href="#work" class="cta-button" data-i18n="hero_cta">Ver Projetos</a>
+                </div>
+
+                <div class="hero-image-area">
+                    <div class="profile-frame" style="max-width: 450px; max-height: 70vh;">
+                        <!-- Imagem do desenvolvedor (Pasta img na raiz) -->
+                        <img src="img/lo.png" alt="Washington Lourenço da Silva Filho" style="object-position: top;">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="scroll-hint" data-i18n="scroll_hint">Deslize para navegar</div>
+
+            <div class="side-label">
+                Washington Lourenço // Protocolo 2026
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience">
+            <div class="section-intro">
+                <h2><span data-i18n="nav_experience">Experi&ecirc;ncias</span><br><span data-i18n="nav_experience_sub"
+                        style="color: rgba(255,255,255,0.05); -webkit-text-stroke: 1px var(--stellar-white);">Profissionais</span>
+                </h2>
+                <p data-i18n="experience_summary">
+                    Experi&ecirc;ncias na Mega Solution Tecnologia, unindo suporte, desenvolvimento de sistemas e
+                    melhoria de processos internos.
+                </p>
+            </div>
+
+            <div class="experience-timeline">
+                <article class="experience-card">
+                    <div class="experience-logo">
+                        <img src="img/megasol.PNG" alt="Mega Solution Tecnologia">
+                    </div>
+                    <div class="experience-content">
+                        <span class="experience-period" data-i18n="exp_helpdesk_period">Outubro de 2025 at&eacute; Janeiro de 2026</span>
+                        <h3 data-i18n="exp_helpdesk_role">Help Desk</h3>
+                        <h4>Mega Solution Tecnologia</h4>
+                        <p data-i18n="exp_helpdesk_text_1">Atuei como <strong>Help Desk</strong>, prestando suporte t&eacute;cnico a usu&aacute;rios, realizando diagn&oacute;stico e resolu&ccedil;&atilde;o de problemas relacionados a hardware, software, sistemas operacionais, redes e acessos.</p>
+                        <p data-i18n="exp_helpdesk_text_2">Durante essa experi&ecirc;ncia, desenvolvi habilidades em atendimento ao usu&aacute;rio, an&aacute;lise e solu&ccedil;&atilde;o de incidentes, manuten&ccedil;&atilde;o de equipamentos, configura&ccedil;&atilde;o de esta&ccedil;&otilde;es de trabalho e suporte remoto e presencial, sempre priorizando a agilidade, a qualidade no atendimento e a continuidade das opera&ccedil;&otilde;es.</p>
+                        <p data-i18n="exp_helpdesk_text_3">Essa viv&ecirc;ncia fortaleceu minha capacidade de resolver problemas, trabalhar sob press&atilde;o, comunicar solu&ccedil;&otilde;es de forma clara e contribuir para um ambiente de TI mais eficiente e confi&aacute;vel.</p>
+                    </div>
+                </article>
+
+                <article class="experience-card experience-card--featured">
+                    <div class="experience-logo">
+                        <img src="img/megasol.PNG" alt="Mega Solution Tecnologia">
+                    </div>
+                    <div class="experience-content">
+                        <span class="experience-period" data-i18n="exp_dev_period">Janeiro de 2026 at&eacute; Abril de 2026</span>
+                        <h3 data-i18n="exp_dev_role">Desenvolvedor e Analista de TI</h3>
+                        <h4>Mega Solution Tecnologia</h4>
+                        <p data-i18n="exp_dev_text_1">Fui promovido para <strong>Desenvolvedor e Analista de TI</strong>, sendo respons&aacute;vel pelo desenvolvimento de sistemas e solu&ccedil;&otilde;es voltadas &agrave; otimiza&ccedil;&atilde;o de processos internos e &agrave; transforma&ccedil;&atilde;o digital da empresa.</p>
+                        <p data-i18n="exp_dev_text_2">Liderei a cria&ccedil;&atilde;o e implementa&ccedil;&atilde;o de sistemas que automatizaram atividades operacionais, reduziram tarefas manuais e aprimoraram a integra&ccedil;&atilde;o entre setores. Essas solu&ccedil;&otilde;es contribu&iacute;ram para uma <strong>acelera&ccedil;&atilde;o de aproximadamente 80% na gest&atilde;o e no atendimento</strong>, al&eacute;m de proporcionar uma <strong>melhoria de cerca de 90% na comunica&ccedil;&atilde;o interna</strong>, tornando os processos mais &aacute;geis, organizados e eficientes.</p>
+                        <p data-i18n="exp_dev_text_3">Tamb&eacute;m participei da an&aacute;lise de requisitos, desenvolvimento e manuten&ccedil;&atilde;o de aplica&ccedil;&otilde;es, integra&ccedil;&atilde;o de sistemas, suporte t&eacute;cnico, gerenciamento de bancos de dados e melhoria cont&iacute;nua dos processos, sempre com foco em desempenho, escalabilidade e experi&ecirc;ncia dos usu&aacute;rios.</p>
+                        <p data-i18n="exp_dev_text_4">Essa experi&ecirc;ncia fortaleceu minhas compet&ecirc;ncias em desenvolvimento de software, an&aacute;lise de sistemas, automa&ccedil;&atilde;o de processos, resolu&ccedil;&atilde;o de problemas e entrega de solu&ccedil;&otilde;es alinhadas &agrave;s necessidades do neg&oacute;cio.</p>
+                    </div>
+                </article>
+
+                <article class="experience-card">
+                    <div class="experience-logo">
+                        <img src="img/logo-livehsop.PNG" alt="Liveshop Turbo">
+                    </div>
+                    <div class="experience-content">
+                        <span class="experience-period" data-i18n="exp_data_period">Abril de 2026 at&eacute; Junho de 2026</span>
+                        <h3 data-i18n="exp_data_role">Analista de Dados</h3>
+                        <h4>Liveshop Turbo</h4>
+                        <p data-i18n="exp_data_text_1">Atuei como <strong>Analista de Dados e Gestor de Campanhas (Meta Ads)</strong>, sendo respons&aacute;vel pelo planejamento, execu&ccedil;&atilde;o, monitoramento e otimiza&ccedil;&atilde;o de campanhas de m&iacute;dia paga com foco em performance e resultados.</p>
+                        <p data-i18n="exp_data_text_2">Realizei a an&aacute;lise de m&eacute;tricas e KPIs, como CPC, CPM, CTR, CPL, CPA, ROAS e taxa de convers&atilde;o, transformando dados em insights estrat&eacute;gicos para a tomada de decis&atilde;o. Conduzi testes A/B, segmenta&ccedil;&atilde;o de p&uacute;blicos, otimiza&ccedil;&atilde;o de criativos, controle de or&ccedil;amento e acompanhamento do funil de vendas, buscando maximizar o retorno sobre o investimento.</p>
+                        <p data-i18n="exp_data_text_3">Tamb&eacute;m desenvolvi dashboards e relat&oacute;rios gerenciais para acompanhamento do desempenho das campanhas, identificando oportunidades de melhoria e apoiando decis&otilde;es baseadas em dados. Essa atua&ccedil;&atilde;o fortaleceu minhas habilidades em an&aacute;lise de dados, marketing de performance, gest&atilde;o de tr&aacute;fego pago, visualiza&ccedil;&atilde;o de indicadores e otimiza&ccedil;&atilde;o cont&iacute;nua de campanhas.</p>
+                    </div>
+                </article>
+
+                <article class="experience-card experience-card--featured">
+                    <div class="experience-logo">
+                        <img src="img/logo-livehsop.PNG" alt="Liveshop Turbo">
+                    </div>
+                    <div class="experience-content">
+                        <span class="experience-period" data-i18n="exp_junior_period">Junho de 2026 at&eacute; o momento</span>
+                        <h3 data-i18n="exp_junior_role">Desenvolvedor J&uacute;nior</h3>
+                        <h4>Liveshop Turbo</h4>
+                        <p data-i18n="exp_junior_text_1"><strong>Desenvolvedor J&uacute;nior | Foco em Front-end e Desenvolvimento de Ferramentas</strong></p>
+                        <p data-i18n="exp_junior_text_2">Atuei no desenvolvimento de aplica&ccedil;&otilde;es e ferramentas internas voltadas &agrave; automa&ccedil;&atilde;o de processos e ao aumento da produtividade, com foco na cria&ccedil;&atilde;o de interfaces intuitivas e solu&ccedil;&otilde;es que gerassem impacto direto nas opera&ccedil;&otilde;es da empresa.</p>
+                        <p data-i18n="exp_junior_text_3">Fui respons&aacute;vel pela cria&ccedil;&atilde;o do <strong>LiveShop TOOLS</strong>, uma plataforma interna que centraliza documenta&ccedil;&otilde;es, scripts e ferramentas operacionais. O sistema automatizou processos que antes eram executados manualmente, reduzindo significativamente o tempo de execu&ccedil;&atilde;o de diversas atividades. Entre os principais resultados, destacam-se tarefas que levavam dias e passaram a ser conclu&iacute;das em cerca de <strong>30 minutos</strong>, al&eacute;m da automatiza&ccedil;&atilde;o da gera&ccedil;&atilde;o de contratos do RH, reduzindo o processo de aproximadamente <strong>2 horas para apenas 10 minutos</strong>, promovendo ganhos expressivos de produtividade em toda a opera&ccedil;&atilde;o.</p>
+                        <p data-i18n="exp_junior_text_4">Tamb&eacute;m participei do desenvolvimento da <strong>Live Que Vende</strong>, plataforma SaaS criada para integrar produtos &agrave;s transmiss&otilde;es ao vivo no Instagram, proporcionando uma experi&ecirc;ncia de compra em tempo real e contribuindo para a evolu&ccedil;&atilde;o da estrat&eacute;gia de live commerce da empresa.</p>
+                        <p data-i18n="exp_junior_text_5">Al&eacute;m do desenvolvimento de software, participei diretamente da elabora&ccedil;&atilde;o de <strong>relat&oacute;rios t&eacute;cnicos e de performance</strong>, apoiando a tomada de decis&otilde;es baseada em dados. Atuei em conjunto com a equipe de gestores da LiveShop no desenvolvimento da ferramenta de <strong>Impulsionar</strong>, colaborando com estudos, levantamento de requisitos, valida&ccedil;&atilde;o de funcionalidades e melhorias voltadas &agrave; integra&ccedil;&atilde;o com o ecossistema da <strong>Meta</strong>, contribuindo para a evolu&ccedil;&atilde;o da plataforma e da experi&ecirc;ncia dos usu&aacute;rios.</p>
+                        <p data-i18n="exp_junior_text_6">Ao longo dessa experi&ecirc;ncia, desenvolvi interfaces front-end, implementei novas funcionalidades, participei da integra&ccedil;&atilde;o entre sistemas e trabalhei lado a lado com equipes multidisciplinares, sempre buscando criar solu&ccedil;&otilde;es escal&aacute;veis, eficientes e alinhadas &agrave;s necessidades do neg&oacute;cio.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="work">
+            <div style="max-width: 700px; margin-bottom: 5rem;">
+                <h2><span data-i18n="nav_work">Projetos</span><br><span data-i18n="nav_work_sub"
+                        style="color: rgba(255,255,255,0.05); -webkit-text-stroke: 1px var(--stellar-white);">Orbitais</span>
+                </h2>
+                <p data-i18n="work_summary" style="color: rgba(255,255,255,0.6); font-size: 1.1rem;">
+                    Uma coleção de artefatos digitais e sistemas de alta performance, desenvolvidos com precisão e
+                    visão de futuro.
+                </p>
+            </div>
+
+            <div class="project-grid">
+
+                <!-- Project 01 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <!-- Substitua pelo caminho da imagem do projeto -->
+                        <img src="img/megasis.jpg" alt="Preview Deep Design UI">
+                    </div>
+                    <span class="num">02</span>
+                    <h3>MEGASIS</h3>
+                    <p data-i18n="megasis_desc">Solução inteligente de CRM para gestão estratégica de leads e
+                        fidelização de clientes, com
+                        dashboards interativos e automação de processos comerciais para empresas privadas.</p>
+                    <div class="tags-row" style="margin-top: auto;">
+                        <div class="tag">HTML / CSS / PHP / SQL / JS</div>
+                    </div>
+                    <p class="project-private-note" data-i18n="megasis_private_note">Reposit&oacute;rio privado sem permiss&atilde;o para amostra dele, apenas permiss&atilde;o para fala.</p>
+                </div>
+
+                <!-- Project 02 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <!-- Substitua pelo caminho da imagem do projeto -->
+                        <img src="img/bar-control.png" alt="Preview Bar Control">
+                    </div>
+                    <span class="num">01</span>
+                    <h3>Bar Control</h3>
+                    <p data-i18n="barber_desc">Ecossistema completo de gestão para barbearias, com métricas financeiras
+                        integradas e agendamento
+                        inteligente.</p>
+                    <div class="tags-row" style="margin-top: auto;">
+                        <div class="tag">HTML / CSS / PHP / SQL / JS</div>
+                    </div>
+                    <a href="https://github.com/Dev-Washington/BARBEARIA_ROCHA" class="btn-go" data-i18n="project_go">Ir
+                        para o GitHub</a>
+                </div>
+
+                <!-- Project 03 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <!-- Substitua pelo caminho da imagem do projeto -->
+                        <img src="img/ecotra.jpg" alt="Preview Infra Stream">
+                    </div>
+                    <span class="num">03</span>
+                    <h3>EcoControl</h3>
+                    <p data-i18n="ecocontrol_desc">Sistema robusto de gestão de frotas e serviços logísticos, com foco
+                        em eficiência operacional e
+                        monitoramento de performance em tempo real para entregas.</p>
+                    <div class="tags-row" style="margin-top: auto;">
+                        <div class="tag">HTML / CSS / PHP / SQL / JS</div>
+                    </div>
+                    <a href="https://github.com/Dev-Washington/EcoControl-Agreste-Construcoes" class="btn-go"
+                        data-i18n="project_go">Ir para o GitHub</a>
+                </div>
+                <!-- Project 04 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <!-- Substitua pelo caminho da imagem do projeto -->
+                        <img src="img/alvatech.png" alt="Preview Portifolio">
+                    </div>
+                    <span class="num">04</span>
+                    <h3>ALV4 TECH</h3>
+                    <p data-i18n="alv4_desc">Projeto privado estilo CRM para empresa que querem gerenciar de forma
+                        completo seu sistema.</p>
+                    <div class="tags-row" style="margin-top: auto;">
+                        <div class="tag">HTML / CSS / PHP / SQL / JS</div>
+                    </div>
+                    <a href="https://github.com/Dev-Washington/ALV4-TECH" class="btn-go" data-i18n="project_go">Ir para
+                        o GitHub</a>
+                </div>
+                <!-- Project 04 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <!-- Substitua pelo caminho da imagem do projeto -->
+                        <img src="img/uniresumo.jpg" alt="Preview Portifolio">
+                    </div>
+                    <span class="num">05</span>
+                    <h3>UNIRESUMO</h3>
+                    <p data-i18n="uniresumo_desc">Aplicativo de gerenciamento de resumos acadêmicos para instituições de ensino, projetado especialmente para apoiar estudantes com TDAH e dificuldades de concentração, oferecendo recursos que facilitam a organização, síntese de conteúdos e melhoria do desempenho acadêmico.</p>
+                    <div class="tags-row" style="margin-top: auto;">
+                        <div class="tag">HTML / CSS / PHP / SQL / JS</div>
+                    </div>
+                </div>
+
+                <!-- Project 06 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="img/liveshop-turbo.png" alt="Preview LiveShop Turbo">
+                    </div>
+                    <span class="num">06</span>
+                    <h3>LiveShop Turbo</h3>
+                    <p data-i18n="liveshop_turbo_desc">Landing page institucional para consultoria de live commerce, com sele&ccedil;&atilde;o de idiomas, apresenta&ccedil;&atilde;o de servi&ccedil;os, prova social, resultados comerciais e chamada para agendamento de reuni&atilde;o estrat&eacute;gica.</p>
+                    <div class="tags-row" style="margin-top: auto;">
+                        <div class="tag">HTML / CSS / JS / Landing Page</div>
+                    </div>
+                    <a href="https://www.liveshopturbo.com.br/" target="_blank" class="btn-go" data-i18n="project_visit">Acessar Landing Page</a>
+                </div>
+
+                <!-- Project 07 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="img/liveshop-blog.webp" alt="Preview LiveShop Blog">
+                    </div>
+                    <span class="num">07</span>
+                    <h3>LiveShop Blog</h3>
+                    <p data-i18n="liveshop_blog_desc">Blog E-Varejo da LiveShop Turbo, desenvolvido para publicar conte&uacute;dos estrat&eacute;gicos sobre vendas, live commerce, varejo digital e crescimento comercial, mantendo a identidade visual da marca e navega&ccedil;&atilde;o integrada &agrave; landing principal.</p>
+                    <div class="tags-row" style="margin-top: auto;">
+                        <div class="tag">HTML / CSS / JS / Blog</div>
+                    </div>
+                    <a href="https://www.liveshopturbo.com.br/blog.html" target="_blank" class="btn-go" data-i18n="project_visit_blog">Acessar Blog</a>
+                </div>
+            </div>
+
+            <div
+                style="margin-top: 5rem; text-align: left; opacity: 0.3; font-size: 0.8rem; letter-spacing: 0.2em; text-transform: uppercase;">
+                Continuidade da Exploração // Próximos Setores
+            </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Formação -->
+        <section id="formation">
+            <div style="width: 100%;">
+                <h2><span data-i18n="nav_formation">Formação</span><br><span data-i18n="nav_formation_sub"
+                        style="color: rgba(255,255,255,0.05); -webkit-text-stroke: 1px var(--stellar-white);">Acadêmica</span>
+                </h2>
+
+                <div class="formation-list">
+                    <div class="formation-item">
+                        <h4>UniFavip Wyden</h4>
+                        <p data-i18n="course_ads">Análise e Desenvolvimento de Sistemas (Graduando • 2025 – 2027)</p>
+                    </div>
+                    <div class="formation-item">
+                        <h4>SENAI Aripuanã</h4>
+                        <p data-i18n="course_senai_1">Qualificação em Operador de Computador, Redes, Hardware e
+                            Informática Industrial</p>
+                    </div>
+                    <div class="formation-item">
+                        <h4>SENAI Aripuanã</h4>
+                        <p data-i18n="course_senai_2">Administração e RH (160h) • Excel Intermediário Especializado</p>
+                    </div>
+                    <div class="formation-item">
+                        <h4>Curso em Vídeo</h4>
+                        <p data-i18n="course_video">HTML5 e CSS3 Modulo 1 (Certificado de Conclusão)</p>
+                    </div>
+                    <div class="formation-item">
+                        <h4>SOA - Santander Open Academy</h4>
+                        <p data-i18n="soa1">Liderança para um Mundo Digital</p>
+                    </div>
+                    <div class="formation-item">
+                        <h4>SOA - Santander Open Academy</h4>
+                        <p data-i18n="soa2">Comunicação Efetiva</p>
+                    </div>
+                    <div class="formation-item">
+                        <h4>SOA - Santander Open Academy</h4>
+                        <p data-i18n="soa3">Liderança</p>
+                    </div>
+                    <div class="formation-item">
+                        <h4>SOA - Santander Open Academy</h4>
+                        <p data-i18n="soa4">Pensamento Crítico & Resolução de Problemas</p>
+                    </div>
+                    <div class="formation-item">
+                        <h4>SOA - Santander Open Academy</h4>
+                        <p data-i18n="soa5">Gestão de Projetos e Fundamentos de métodos Agile</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Contato -->
+        <section id="contact">
+            <div style="width: 100%;">
+                <h2><span data-i18n="nav_contact">Contato</span><br><span data-i18n="nav_contact_sub"
+                        style="color: rgba(255,255,255,0.05); -webkit-text-stroke: 1px var(--stellar-white);">Pessoal</span>
+                </h2>
+                <p data-i18n="contact_summary" style="color: rgba(255,255,255,0.6);">Disponível para novos desafios e
+                    colaborações inovadoras.</p>
+
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <h4 data-i18n="label_phone">Telefone</h4>
+                        <p>(62) 98312-9788</p>
+                    </div>
+                    <div class="contact-card">
+                        <h4 data-i18n="label_email">Email Principal</h4>
+                        <p>devlourenco2006@gmail.com</p>
+                    </div>
+                    <div class="contact-card">
+                        <h4 data-i18n="label_loc">Localização</h4>
+                        <p>Av. Joaquim Jose de freitas, 332<br>Indianópolis, Caruaru - PE</p>
+                    </div>
+                </div>
+
+                <!-- Social Orbit Links -->
+                <div class="social-links">
+                    <a href="https://github.com/Dev-Washington" target="_blank" class="social-item" title="GitHub">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/washington-lourenço/" target="_blank" class="social-item"
+                        title="LinkedIn">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                        </svg>
+                    </a>
+                    <a href="https://WA.me/+5562983129788" target="_blank" class="social-item" title="WhatsApp">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.438 9.889-9.886.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.98zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+                        </svg>
+                    </a>
+                    <a href="Washington Lourenço.pdf" target="_blank" class="social-item social-item--cv"
+                        title="Currículo / Resume" data-i18n-title="label_cv">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm-1 2l5 5h-5V4zM6 20V4h5v7h7v9H6z" />
+                            <path d="M8 13h8v1.5H8zm0 3h8v1.5H8zm0-6h3v1.5H8z" />
+                        </svg>
+                        <span class="cv-label" data-i18n="label_cv_short">CV</span>
+                    </a>
+                </div>
+            </div>
+
+            <div
+                style="margin-top: 8rem; text-align: center; opacity: 0.3; font-size: 0.8rem; letter-spacing: 0.2em; text-transform: uppercase;">
+                • Washington Lourenço • Analista & Desenvolvedor •
+            </div>
+        </section>
+    </main>
+
+    <!-- SVG Filter para Neon em Imagem sem Transparência -->
+    <svg width="0" height="0" style="position: absolute;">
+        <filter id="neon-glow" x="-50%" y="-50%" width="200%" height="200%">
+            <!-- PASSO 1: Cria um mapa de brilho baseado na luz da imagem -->
+            <feColorMatrix type="luminanceToAlpha" result="glow_map" />
+
+            <!-- PASSO 2: Cria o efeito Neon suave no entorno -->
+            <feGaussianBlur in="glow_map" stdDeviation="12" result="blur" />
+            <feFlood flood-color="#00d1ff" result="neon_color" />
+            <feComposite in="neon_color" in2="blur" operator="in" result="glow_layer" />
+
+            <!-- PASSO 3: Mescla o astronauta original com o brilho galático -->
+            <feMerge>
+                <feMergeNode in="glow_layer" />
+                <feMergeNode in="glow_layer" />
+                <feMergeNode in="SourceGraphic" />
+            </feMerge>
+        </filter>
+    </svg>
+
+    <!-- Language Selector Modal -->
+    <div id="lang-selector">
+        <div class="lang-card">
+            <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">MISSION CONTROL</h2>
+            <p style="opacity: 0.6; letter-spacing: 0.2em;">SELECT YOUR INTERFACE LANGUAGE</p>
+
+            <div class="lang-grid">
+                <button class="lang-opt" onclick="changeLanguage('pt')">
+                    <h3>PORTUGUÊS</h3>
+                    <p>Brasil</p>
+                </button>
+                <button class="lang-opt" onclick="changeLanguage('en')">
+                    <h3>ENGLISH</h3>
+                    <p>International</p>
+                </button>
+                <button class="lang-opt" onclick="changeLanguage('es')">
+                    <h3>ESPAÑOL</h3>
+                    <p>Latinoamérica</p>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Space Engine (Pasta js na raiz) -->
+    <script src="js/space-engine.js"></script>
+    <!-- i18n Logic -->
+    <script src="js/i18n.js"></script>
+</body>
+
+</html>
