@@ -1178,3 +1178,64 @@ dialog {
     padding: 30px;
   }
 }
+
+.project-card-thumbnail {
+  position: relative;
+}
+.media-count {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  border: 1px solid #8798d070;
+  background: #0b1028e8;
+  color: #e9f0ff;
+  border-radius: 5px;
+  padding: 5px 9px;
+  font-size: 0.75rem;
+  backdrop-filter: blur(8px);
+}
+.open-source-band {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 30px;
+  align-items: center;
+}
+.catalog-showcase {
+  min-width: 0;
+  margin: 0;
+}
+.catalog-showcase img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.catalog-showcase figcaption {
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: #b6c4df;
+  margin-top: 13px;
+}
+.open-source-band .lsk-numbers {
+  grid-column: 1 / -1;
+  justify-content: flex-start;
+  border-top: 1px solid #576b9c6b;
+  padding-top: 24px;
+  gap: 50px;
+}
+.open-source-band .lsk-numbers strong {
+  font-size: 2.6rem;
+}
+.dialog-media img {
+  height: auto;
+  display: block;
+}
+@media (max-width: 800px) {
+  .open-source-band {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .open-source-band .lsk-numbers {
+    justify-content: space-between;
+    gap: 20px;
+  }
+}

@@ -65,6 +65,13 @@
     project.media?.caption
       ? t(project.media.caption)
       : `${t("projectImage")} · ${project[language].title}`;
+  const projectImages = (project) =>
+    project.media?.gallery ||
+    (project.media?.image
+      ? [{ image: project.media.image, caption: project.media.caption }]
+      : []);
+  const imageCaption = (project, item) =>
+    item.caption ? t(item.caption) : mediaCaption(project);
   const projectLogo = (project, className) =>
     project.media?.logo
       ? `<img class="${className}" src="${escape(project.media.logo)}" alt="${escape(project[language].title)}" loading="lazy" width="125" height="60">`
@@ -87,7 +94,7 @@
     grid.innerHTML = visible
       .map(
         (p) =>
-          `<article class="project-card">${p.media?.image ? `<div class="project-card-thumbnail"><img src="${escape(p.media.image)}" alt="${escape(mediaCaption(p))}" width="640" height="360" loading="lazy" decoding="async"></div>` : ""}<div class="project-card-top">${projectLogo(p, "project-logo")}<span class="meta">${escape(t("category_" + p.category))}</span></div><h3>${escape(p[language].title)}</h3><p>${escape(excerpt(p[language].description))}</p><button class="text-link" data-project="${escape(p.id)}" aria-label="${escape(t("caseDetails") + ": " + p[language].title)}">${escape(t("caseDetails"))}</button></article>`,
+          `<article class="project-card">${p.media?.image ? `<div class="project-card-thumbnail"><img src="${escape(p.media.image)}" alt="${escape(mediaCaption(p))}" width="640" height="360" loading="lazy" decoding="async">${projectImages(p).length > 1 ? `<span class="media-count">${escape(t("imageCount").replace("{count}", projectImages(p).length))}</span>` : ""}</div>` : ""}<div class="project-card-top">${projectLogo(p, "project-logo")}<span class="meta">${escape(t("category_" + p.category))}</span></div><h3>${escape(p[language].title)}</h3><p>${escape(excerpt(p[language].description))}</p><button class="text-link" data-project="${escape(p.id)}" aria-label="${escape(t("caseDetails") + ": " + p[language].title)}">${escape(t("caseDetails"))}</button></article>`,
       )
       .join("");
     $("#project-count").textContent = t("count")
@@ -104,9 +111,12 @@
 
   function renderDialog(project) {
     const content = project[language];
-    const media = project.media?.image
-      ? `<figure class="dialog-media"><img src="${escape(project.media.image)}" alt="${escape(mediaCaption(project))}"><figcaption>${escape(mediaCaption(project))}</figcaption><a class="original-image" href="${escape(project.media.image)}" target="_blank" rel="noopener noreferrer">${escape(t("fullImage"))}</a></figure>`
-      : "";
+    const media = projectImages(project)
+      .map(
+        (item) =>
+          `<figure class="dialog-media"><img src="${escape(item.image)}" alt="${escape(imageCaption(project, item))}" loading="lazy"><figcaption>${escape(imageCaption(project, item))}</figcaption><a class="original-image" href="${escape(item.image)}" target="_blank" rel="noopener noreferrer">${escape(t("fullImage"))}</a></figure>`,
+      )
+      .join("");
     $("#dialog-content").innerHTML =
       `${project.media?.logo ? projectLogo(project, "dialog-project-logo") : ""}<p class="dialog-kicker">${escape(t("category_" + project.category))}</p><h2 id="dialog-title">${escape(content.title)}</h2>${media}<p>${escape(content.description)}</p><h3>${escape(t("roleTitle"))}</h3><p>${escape(content.role)}</p><div class="dialog-tags">${project.tags.map((tag) => `<span class="pill">${escape(translateTag(tag))}</span>`).join("")}</div>${project.links.length ? `<div class="dialog-links">${project.links.map((link) => `<a class="button ${link.url.includes("github.com/") ? "button-outline" : "button-primary"}" href="${escape(link.url)}" target="_blank" rel="noopener noreferrer">${escape(t(link.url.includes("github.com/") ? "publicCode" : "visit"))}</a>`).join("")}</div>` : `<p class="dialog-private">${escape(t("privateCode"))}</p>`}`;
   }

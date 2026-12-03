@@ -11,3 +11,10 @@ As imagens dos projetos preservam os arquivos originais; composição, enquadram
 - **Ícones de tecnologias:** [Devicon](https://github.com/devicons/devicon), licença MIT incluída em `img/technologies/LICENSE-devicon.txt`. As marcas pertencem aos respectivos titulares.
 
 Estrelas, órbitas, iluminação e profundidade do tema espacial são elementos decorativos produzidos em canvas e CSS. Não são telas de sistemas. Os efeitos respeitam a preferência de redução de movimento e podem ser pausados no cabeçalho.
+
+Capturas acrescentadas em 02/12/2026, sem dados de clientes, credenciais ou registros de funcionários:
+
+- **CLS Ponto Digital:** tela pública inicial em https://pontodigital.clscontrutora.com.br, campo CPF vazio.
+- **Lourenço:** tela de acesso do PDV em https://lourenco-pdv.onrender.com e página inicial da loja em https://lourenco-loja.onrender.com. Logo do repositório original da marca.
+- **Studio Senior:** página pública https://studioseniorpe.com.br (destino oficial do antigo endereço).
+- **Catálogo LSK:** página pública https://biblioteca-skill-lourenco.vercel.app.

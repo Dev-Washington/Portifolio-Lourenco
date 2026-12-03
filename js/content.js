@@ -165,6 +165,15 @@ window.PORTFOLIO_CONTENT = {
       leadershipCourse: "Liderança",
       criticalThinking: "Pensamento Crítico & Resolução de Problemas",
       agileCourse: "Gestão de Projetos e Fundamentos de Métodos Agile",
+      pontoImageCaption:
+        "Tela de entrada do CLS Ponto Digital para registro de jornada.",
+      pdvImageCaption: "Tela de acesso ao sistema de gestão e PDV da Lourenço.",
+      shopImageCaption: "Página inicial da loja online Use.Lourenço.",
+      studioImageCaption:
+        "Página oficial do Studio Senior, com acesso ao agendamento online.",
+      catalogImageCaption:
+        "Página real do Catálogo LSK de skills e ferramentas para Claude Code.",
+      imageCount: "{count} imagens",
     },
     en: {
       skip: "Skip to content",
@@ -330,6 +339,16 @@ window.PORTFOLIO_CONTENT = {
       leadershipCourse: "Leadership",
       criticalThinking: "Critical Thinking & Problem Solving",
       agileCourse: "Project Management and Agile Methods Fundamentals",
+      pontoImageCaption:
+        "CLS Digital Time Tracking entry screen for attendance records.",
+      pdvImageCaption:
+        "Login screen for the Lourenço management and point-of-sale system.",
+      shopImageCaption: "Use.Lourenço online store homepage.",
+      studioImageCaption:
+        "Official Studio Senior page with access to online booking.",
+      catalogImageCaption:
+        "The live LSK Catalog page for Claude Code skills and tools.",
+      imageCount: "{count} images",
     },
     es: {
       skip: "Ir al contenido",
@@ -496,6 +515,16 @@ window.PORTFOLIO_CONTENT = {
       leadershipCourse: "Liderazgo",
       criticalThinking: "Pensamiento Crítico y Resolución de Problemas",
       agileCourse: "Gestión de Proyectos y Fundamentos de Métodos Agile",
+      pontoImageCaption:
+        "Pantalla de entrada de CLS Ponto Digital para el registro de jornada.",
+      pdvImageCaption:
+        "Pantalla de acceso al sistema de gestión y punto de venta de Lourenço.",
+      shopImageCaption: "Página inicial de la tienda online Use.Lourenço.",
+      studioImageCaption:
+        "Página oficial de Studio Senior con acceso a reservas online.",
+      catalogImageCaption:
+        "Página real del Catálogo LSK de herramientas y skills para Claude Code.",
+      imageCount: "{count} imágenes",
     },
   },
   projects: [
@@ -555,6 +584,8 @@ window.PORTFOLIO_CONTENT = {
       },
       media: {
         logo: "img/projects/cls-logo.png",
+        image: "img/projects/cls-ponto-digital.jpg",
+        caption: "pontoImageCaption",
       },
     },
     {
@@ -730,6 +761,8 @@ window.PORTFOLIO_CONTENT = {
       },
       media: {
         logo: "img/projects/studio-senior-logo.png",
+        image: "img/projects/studio-senior.jpg",
+        caption: "studioImageCaption",
       },
     },
     {
@@ -755,6 +788,21 @@ window.PORTFOLIO_CONTENT = {
         description:
           "Gestión de caja, inventario, clientes y finanzas para LOURENÇO Sport Fine.",
         role: "Desarrollo de interfaces y funcionalidades para la operación de la tienda.",
+      },
+      media: {
+        logo: "img/projects/lourenco-logo.png",
+        image: "img/projects/lourenco-pdv.jpg",
+        caption: "pdvImageCaption",
+        gallery: [
+          {
+            image: "img/projects/lourenco-pdv.jpg",
+            caption: "pdvImageCaption",
+          },
+          {
+            image: "img/projects/lourenco-loja.jpg",
+            caption: "shopImageCaption",
+          },
+        ],
       },
     },
     {
@@ -821,59 +869,6 @@ window.PORTFOLIO_CONTENT = {
       },
     },
     {
-      id: "vem-gestao",
-      category: "development",
-      mark: "VG",
-      tags: ["Gestão", "Produto"],
-      links: [],
-      pt: {
-        title: "Vem Gestão — administração interna",
-        description:
-          "Sistema de apoio à gestão interna do Vem Comigo e à organização da equipe. Reúne frentes administrativas e de acompanhamento do produto.",
-        role: "definição dos fluxos e desenvolvimento da plataforma de gestão.",
-      },
-      en: {
-        title: "Vem Gestão — internal administration",
-        description:
-          "A system supporting Vem Comigo's internal management and team organization, with administrative and product-management workstreams.",
-        role: "defining workflows and developing the management platform.",
-      },
-      es: {
-        title: "Vem Gestão — administración interna",
-        description:
-          "Sistema en desarrollo para la gestión interna y la organización del equipo de Vem Comigo.",
-        role: "Definición de flujos y desarrollo de la plataforma.",
-      },
-      media: {
-        logo: "img/projects/vem-comigo-logo.png",
-      },
-    },
-    {
-      id: "jonh-silva-academy",
-      category: "web",
-      mark: "JS",
-      tags: ["Landing page", "Web"],
-      links: [],
-      pt: {
-        title: "Jonh Silva Academy — presença digital",
-        description:
-          "Landing page para apresentação de cursos e página de links para organizar os canais da marca.",
-        role: "Desenvolvimento das páginas, interfaces e experiência de navegação.",
-      },
-      en: {
-        title: "Jonh Silva Academy — digital presence",
-        description:
-          "A course landing page and link hub organizing the brand’s public channels.",
-        role: "Development of pages, interfaces and navigation.",
-      },
-      es: {
-        title: "Jonh Silva Academy — presencia digital",
-        description:
-          "Landing page para cursos y página de enlaces para organizar los canales de la marca.",
-        role: "Desarrollo de páginas e interfaces para la presencia digital.",
-      },
-    },
-    {
       id: "live-que-vende",
       category: "prototype",
       mark: "LQV",
@@ -901,40 +896,6 @@ window.PORTFOLIO_CONTENT = {
         description:
           "Demostración de las experiencias de vendedores y clientes en live commerce, con material de identidad visual.",
         role: "Construcción del prototipo, organización de recorridos y documentación visual.",
-      },
-    },
-    {
-      id: "empresa-tech-teste",
-      category: "prototype",
-      mark: "ET",
-      tags: ["CRM", "JavaScript"],
-      links: [
-        {
-          label: "Abrir demonstração",
-          url: "https://dev-washington.github.io/empresa-tech-teste/",
-        },
-        {
-          label: "Ver repositório público",
-          url: "https://github.com/Dev-Washington/empresa-tech-teste",
-        },
-      ],
-      pt: {
-        title: "EMPRESA TECH TESTE — demonstração de CRM",
-        description:
-          "Versão demonstrativa de um CRM operacional e comercial. Os dados usados na demonstração ficam no navegador, sem conexão com o banco operacional.",
-        role: "desenvolvimento da experiência e preparação de uma versão pública para apresentar os fluxos do sistema. A implementação operacional permanece privada.",
-      },
-      en: {
-        title: "EMPRESA TECH TESTE — CRM demo",
-        description:
-          "A demonstration of an operational and commercial CRM. Demo data stays in the browser without connecting to the operational database.",
-        role: "developing the experience and preparing a public version to present the system's workflows. The operational implementation remains private.",
-      },
-      es: {
-        title: "EMPRESA TECH TESTE — demo de CRM",
-        description:
-          "Demostración de CRM con datos ficticios en el navegador, sin conexión al banco operativo.",
-        role: "Desarrollo y preparación de una versión pública para presentar los flujos.",
       },
     },
     {
@@ -969,6 +930,10 @@ window.PORTFOLIO_CONTENT = {
         description:
           "13 kits y 394 componentes: skills, agentes, comandos y hooks, con instaladores multiplataforma.",
         role: "Curaduría, instaladores, documentación, catálogo y autoría de web-motion. Se preservan las licencias de terceros.",
+      },
+      media: {
+        image: "img/projects/catalogo-lsk.jpg",
+        caption: "catalogImageCaption",
       },
     },
     {
