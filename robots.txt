@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://portifolio-lourenco.vercel.app/sitemap.xml
