@@ -26,9 +26,23 @@
     />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48" />
-    <link rel="icon" href="img/favicon-wl-32.png" type="image/png" sizes="32x32" />
-    <link rel="icon" href="img/favicon-wl.svg" type="image/svg+xml" sizes="any" />
-    <link rel="apple-touch-icon" href="img/favicon-wl-180.png" sizes="180x180" />
+    <link
+      rel="icon"
+      href="img/favicon-wl-32.png"
+      type="image/png"
+      sizes="32x32"
+    />
+    <link
+      rel="icon"
+      href="img/favicon-wl.svg"
+      type="image/svg+xml"
+      sizes="any"
+    />
+    <link
+      rel="apple-touch-icon"
+      href="img/favicon-wl-180.png"
+      sizes="180x180"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -97,14 +111,57 @@
               <path d="M9 8v8M15 8v8" /></svg
             ><span class="motion-label">Pausar efeitos</span>
           </button>
-          <label class="language-control"
-            ><span class="sr-only" data-i18n="language">Idioma</span
-            ><select id="language">
-              <option value="pt">PT</option>
-              <option value="en">EN</option>
-              <option value="es">ES</option>
-            </select></label
-          ><a
+          <div class="language-control">
+            <button
+              id="language-toggle"
+              class="language-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="language-menu"
+              aria-label="Idioma: PT"
+            >
+              <span id="language-current">PT</span>
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="m4 6 4 4 4-4" />
+              </svg>
+            </button>
+            <div
+              id="language-menu"
+              class="language-menu"
+              role="group"
+              aria-label="Idioma"
+              hidden
+            >
+              <button
+                type="button"
+                data-language="pt"
+                lang="pt-BR"
+                aria-pressed="true"
+              >
+                <span class="language-code">PT</span><span>Português</span
+                ><span class="language-check" aria-hidden="true">✓</span>
+              </button>
+              <button
+                type="button"
+                data-language="en"
+                lang="en"
+                aria-pressed="false"
+              >
+                <span class="language-code">EN</span><span>English</span
+                ><span class="language-check" aria-hidden="true">✓</span>
+              </button>
+              <button
+                type="button"
+                data-language="es"
+                lang="es"
+                aria-pressed="false"
+              >
+                <span class="language-code">ES</span><span>Español</span
+                ><span class="language-check" aria-hidden="true">✓</span>
+              </button>
+            </div>
+          </div>
+          <a
             class="header-link"
             href="https://github.com/Dev-Washington"
             target="_blank"
@@ -442,8 +499,8 @@
           <article class="case-secondary">
             <div class="case-meta">
               <span class="eyebrow">AGR FARMA</span
-              ><span class="meta" data-i18n="corporate"
-                >Projeto corporativo</span
+              ><span class="pill pill-live" data-i18n="category_operation"
+                >Em operação</span
               >
             </div>
             <figure class="project-showcase showcase-compact showcase-agr">
@@ -479,8 +536,8 @@
               Áreas conectadas.<br />Gestão com contexto.
             </h3>
             <p data-i18n="agrDescription">
-              Desenvolvimento de um sistema que conecta compras, estoque por
-              lote e validade, vendas, financeiro e processos fiscais.
+              Sistema em operação que conecta compras, estoque por lote e
+              validade, vendas, financeiro e processos fiscais.
             </p>
             <button
               class="text-link case-link"
@@ -489,6 +546,26 @@
             >
               Conhecer o projeto
             </button>
+            <div class="case-demo-links">
+              <a
+                class="button button-primary"
+                href="https://sistema.agrfarma.com.br/demo/crm/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="demoCrm"
+                >Demonstração do CRM</a
+              ><a
+                class="button button-outline"
+                href="https://sistema.agrfarma.com.br/demo/vendas/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="demoStore"
+                >Demonstração da loja</a
+              >
+            </div>
+            <p class="demo-note" data-i18n="demoNotice">
+              Explore as demonstrações com dados fictícios.
+            </p>
           </article>
           <article class="case-secondary">
             <div class="case-meta">

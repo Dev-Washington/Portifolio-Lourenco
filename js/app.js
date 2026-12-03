@@ -72,6 +72,10 @@
       : []);
   const imageCaption = (project, item) =>
     item.caption ? t(item.caption) : mediaCaption(project);
+  const linkLabel = (link) =>
+    link.labelKey
+      ? t(link.labelKey)
+      : t(link.url.includes("github.com/") ? "publicCode" : "visit");
   const projectLogo = (project, className) =>
     project.media?.logo
       ? `<img class="${className}" src="${escape(project.media.logo)}" alt="${escape(project[language].title)}" loading="lazy" width="125" height="60">`
@@ -118,7 +122,7 @@
       )
       .join("");
     $("#dialog-content").innerHTML =
-      `${project.media?.logo ? projectLogo(project, "dialog-project-logo") : ""}<p class="dialog-kicker">${escape(t("category_" + project.category))}</p><h2 id="dialog-title">${escape(content.title)}</h2>${media}<p>${escape(content.description)}</p><h3>${escape(t("roleTitle"))}</h3><p>${escape(content.role)}</p><div class="dialog-tags">${project.tags.map((tag) => `<span class="pill">${escape(translateTag(tag))}</span>`).join("")}</div>${project.links.length ? `<div class="dialog-links">${project.links.map((link) => `<a class="button ${link.url.includes("github.com/") ? "button-outline" : "button-primary"}" href="${escape(link.url)}" target="_blank" rel="noopener noreferrer">${escape(t(link.url.includes("github.com/") ? "publicCode" : "visit"))}</a>`).join("")}</div>` : `<p class="dialog-private">${escape(t("privateCode"))}</p>`}`;
+      `${project.media?.logo ? projectLogo(project, "dialog-project-logo") : ""}<p class="dialog-kicker">${escape(t("category_" + project.category))}</p><h2 id="dialog-title">${escape(content.title)}</h2>${media}<p>${escape(content.description)}</p><h3>${escape(t("roleTitle"))}</h3><p>${escape(content.role)}</p><div class="dialog-tags">${project.tags.map((tag) => `<span class="pill">${escape(translateTag(tag))}</span>`).join("")}</div>${project.links.length ? `${project.demo ? `<p class="demo-note">${escape(t("demoNotice"))}</p>` : ""}<div class="dialog-links">${project.links.map((link) => `<a class="button ${link.url.includes("github.com/") ? "button-outline" : "button-primary"}" href="${escape(link.url)}" target="_blank" rel="noopener noreferrer">${escape(linkLabel(link))}</a>`).join("")}</div>` : `<p class="dialog-private">${escape(t("privateCode"))}</p>`}`;
   }
   function openProject(id, trigger) {
     const project = projects.find((p) => p.id === id);
@@ -140,7 +144,20 @@
     document.documentElement.lang = { pt: "pt-BR", en: "en", es: "es" }[
       language
     ];
-    $("#language").value = language;
+    $("#language-current").textContent = language.toUpperCase();
+    $("#language-toggle").setAttribute(
+      "aria-label",
+      `${t("language")}: ${language.toUpperCase()}`,
+    );
+    $("#language-menu").setAttribute("aria-label", t("language"));
+    document
+      .querySelectorAll("[data-language]")
+      .forEach((button) =>
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.language === language),
+        ),
+      );
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       el.innerHTML = t(el.dataset.i18n);
     });
@@ -160,7 +177,63 @@
       /* Optional preference only. */
     }
   }
-  $("#language").addEventListener("change", (e) => setLanguage(e.target.value));
+  const languageControl = $(".language-control"),
+    languageToggle = $("#language-toggle"),
+    languageMenu = $("#language-menu");
+  const languageOptions = [...languageMenu.querySelectorAll("[data-language]")];
+  function closeLanguages(restoreFocus = false) {
+    languageMenu.hidden = true;
+    languageToggle.setAttribute("aria-expanded", "false");
+    if (restoreFocus) languageToggle.focus();
+  }
+  function openLanguages(focusOption = false) {
+    languageMenu.hidden = false;
+    languageToggle.setAttribute("aria-expanded", "true");
+    if (focusOption)
+      languageOptions
+        .find((button) => button.dataset.language === language)
+        ?.focus();
+  }
+  languageToggle.addEventListener("click", () =>
+    languageMenu.hidden ? openLanguages() : closeLanguages(),
+  );
+  languageToggle.addEventListener("keydown", (event) => {
+    if (["ArrowDown", "ArrowUp"].includes(event.key)) {
+      event.preventDefault();
+      openLanguages(true);
+    }
+  });
+  languageMenu.addEventListener("click", (event) => {
+    const option = event.target.closest("[data-language]");
+    if (option) {
+      setLanguage(option.dataset.language);
+      closeLanguages(true);
+    }
+  });
+  languageControl.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !languageMenu.hidden) {
+      event.preventDefault();
+      closeLanguages(true);
+    }
+    if (event.target === languageToggle || languageMenu.hidden) return;
+    const index = languageOptions.indexOf(document.activeElement);
+    const next = {
+      ArrowDown: (index + 1) % 3,
+      ArrowUp: (index + 2) % 3,
+      Home: 0,
+      End: 2,
+    }[event.key];
+    if (next !== undefined) {
+      event.preventDefault();
+      languageOptions[next].focus();
+    }
+  });
+  languageControl.addEventListener("focusout", (event) => {
+    if (!languageControl.contains(event.relatedTarget)) closeLanguages();
+  });
+  document.addEventListener("pointerdown", (event) => {
+    if (!languageControl.contains(event.target)) closeLanguages();
+  });
   $("#project-filters").addEventListener("click", (e) => {
     const button = e.target.closest("[data-filter]");
     if (!button) return;

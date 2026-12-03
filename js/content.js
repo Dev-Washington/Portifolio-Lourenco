@@ -81,7 +81,7 @@ window.PORTFOLIO_CONTENT = {
       corporate: "Projeto corporativo",
       agrTitle: "Áreas conectadas.<br>Gestão com contexto.",
       agrDescription:
-        "Desenvolvimento de um sistema que conecta compras, estoque por lote e validade, vendas, financeiro e processos fiscais.",
+        "Sistema em operação que conecta compras, estoque por lote e validade, vendas, financeiro e processos fiscais.",
       vemTitle: "Um produto para<br>aproximar pessoas.",
       vemDescription:
         "Como CEO e fundador, conduzo a visão e o desenvolvimento de uma experiência digital voltada ao esporte e à comunidade.",
@@ -174,6 +174,9 @@ window.PORTFOLIO_CONTENT = {
       catalogImageCaption:
         "Página real do Catálogo LSK de skills e ferramentas para Claude Code.",
       imageCount: "{count} imagens",
+      demoCrm: "Demonstração do CRM",
+      demoStore: "Demonstração da loja",
+      demoNotice: "Explore as demonstrações com dados fictícios.",
     },
     en: {
       skip: "Skip to content",
@@ -254,7 +257,7 @@ window.PORTFOLIO_CONTENT = {
       corporate: "Corporate project",
       agrTitle: "Connected teams.<br>Management in context.",
       agrDescription:
-        "Development of a system connecting purchasing, inventory by batch and expiry date, sales, finance and fiscal processes.",
+        "An operational system connecting purchasing, inventory by batch and expiry date, sales, finance and fiscal processes.",
       vemTitle: "A product that brings<br>people together.",
       vemDescription:
         "As CEO and founder, I lead the vision and development of a digital experience focused on sports and community.",
@@ -349,6 +352,9 @@ window.PORTFOLIO_CONTENT = {
       catalogImageCaption:
         "The live LSK Catalog page for Claude Code skills and tools.",
       imageCount: "{count} images",
+      demoCrm: "CRM demo",
+      demoStore: "Store demo",
+      demoNotice: "Explore the demos with fictional data.",
     },
     es: {
       skip: "Ir al contenido",
@@ -431,7 +437,7 @@ window.PORTFOLIO_CONTENT = {
       corporate: "Proyecto corporativo",
       agrTitle: "Áreas conectadas.<br>Gestión con contexto.",
       agrDescription:
-        "Desarrollo de un sistema que conecta compras, inventario por lote y caducidad, ventas, finanzas y procesos fiscales.",
+        "Sistema en operación que conecta compras, inventario por lote y caducidad, ventas, finanzas y procesos fiscales.",
       vemTitle: "Un producto para<br>acercar a las personas.",
       vemDescription:
         "Como CEO y fundador, dirijo la visión y el desarrollo de una experiencia digital centrada en deporte y comunidad.",
@@ -525,6 +531,9 @@ window.PORTFOLIO_CONTENT = {
       catalogImageCaption:
         "Página real del Catálogo LSK de herramientas y skills para Claude Code.",
       imageCount: "{count} imágenes",
+      demoCrm: "Demostración del CRM",
+      demoStore: "Demostración de la tienda",
+      demoNotice: "Explora las demostraciones con datos ficticios.",
     },
   },
   projects: [
@@ -590,26 +599,37 @@ window.PORTFOLIO_CONTENT = {
     },
     {
       id: "agr-farma",
-      category: "corporate",
+      category: "operation",
       mark: "AGR",
       tags: ["Gestão", "Estoque", "Integrações"],
-      links: [],
+      links: [
+        {
+          label: "Demonstração do CRM",
+          labelKey: "demoCrm",
+          url: "https://sistema.agrfarma.com.br/demo/crm/",
+        },
+        {
+          label: "Demonstração da loja",
+          labelKey: "demoStore",
+          url: "https://sistema.agrfarma.com.br/demo/vendas/",
+        },
+      ],
       pt: {
         title: "AGR FARMA — sistema de gestão",
         description:
-          "Gestão de compras, estoque por lote e validade, vendas, financeiro e processos fiscais. O trabalho conecta etapas da operação e centraliza informações para as equipes.",
+          "Em operação. Gestão de compras, estoque por lote e validade, vendas, financeiro e processos fiscais. O trabalho conecta etapas da operação e centraliza informações para as equipes.",
         role: "desenvolvimento e evolução do sistema, entendimento de requisitos e priorização de necessidades junto ao negócio.",
       },
       en: {
         title: "AGR FARMA — management system",
         description:
-          "Purchasing, inventory by batch and expiry date, sales, financial workflows and fiscal processes. The project connects operational stages and centralizes information for the teams.",
+          "In operation. Purchasing, inventory by batch and expiry date, sales, financial workflows and fiscal processes. The project connects operational stages and centralizes information for the teams.",
         role: "system development and improvements, requirements analysis and prioritization with the business.",
       },
       es: {
         title: "AGR FARMA — sistema de gestión",
         description:
-          "Compras, inventario por lote y caducidad, ventas, finanzas y procesos fiscales en un mismo sistema.",
+          "En operación. Compras, inventario por lote y caducidad, ventas, finanzas y procesos fiscales en un mismo sistema.",
         role: "Desarrollo, evolución y análisis de requisitos junto al negocio.",
       },
       media: {
@@ -617,29 +637,30 @@ window.PORTFOLIO_CONTENT = {
         image: "img/projects/agr-interface.jpg",
         caption: "agrImageCaption",
       },
+      demo: true,
     },
     {
       id: "alx",
-      category: "corporate",
+      category: "operation",
       mark: "ALX",
       tags: ["Portal", "Processos"],
       links: [],
       pt: {
         title: "ALX — portal do colaborador",
         description:
-          "Portal para comunicação interna, tarefas, documentos e rotinas administrativas, com recursos para acompanhamento de processos licitatórios.",
+          "Em operação. Portal para comunicação interna, tarefas, documentos e rotinas administrativas, com recursos para acompanhamento de processos licitatórios.",
         role: "implantação e evolução do portal, conectando as necessidades das áreas às funcionalidades utilizadas pelas equipes.",
       },
       en: {
         title: "ALX — employee portal",
         description:
-          "A portal for internal communication, tasks, documents and administrative routines, including tools for tracking procurement processes.",
+          "In operation. A portal for internal communication, tasks, documents and administrative routines, including tools for tracking procurement processes.",
         role: "portal implementation and improvements, connecting business needs to the features used by the teams.",
       },
       es: {
         title: "ALX — portal del colaborador",
         description:
-          "Comunicación interna, tareas, documentos y rutinas administrativas, con seguimiento de procesos de contratación.",
+          "En operación. Comunicación interna, tareas, documentos y rutinas administrativas, con seguimiento de procesos de contratación.",
         role: "Implantación y evolución del portal.",
       },
       media: {
