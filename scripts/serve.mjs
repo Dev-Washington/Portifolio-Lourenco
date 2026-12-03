@@ -10,6 +10,7 @@ const types = {
   ".jpg": "image/jpeg",
   ".png": "image/png",
   ".svg": "image/svg+xml",
+  ".ico": "image/x-icon",
   ".webp": "image/webp",
   ".xml": "application/xml",
   ".txt": "text/plain",
@@ -27,7 +28,7 @@ http
     const file = path.resolve(root, "." + url);
     if (
       !file.startsWith(root + path.sep) ||
-      !/^\/(index\.html|(?:style|cosmos)\.css|robots\.txt|sitemap\.xml|img\/(?:projects\/|technologies\/)?[^/]+|js\/[^/]+)$/.test(
+      !/^\/(index\.html|favicon\.ico|(?:style|cosmos)\.css|robots\.txt|sitemap\.xml|img\/(?:projects\/|technologies\/)?[^/]+|js\/[^/]+)$/.test(
         url,
       ) ||
       !fs.existsSync(file)

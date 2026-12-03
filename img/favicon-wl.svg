@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>Washington Lourenço</title>
+  <defs>
+    <linearGradient id="surface" x1="5" y1="4" x2="58" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#202347"/>
+      <stop offset="1" stop-color="#080d20"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="41" y1="21" x2="59" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7df1ff"/>
+      <stop offset=".55" stop-color="#9fa4ff"/>
+      <stop offset="1" stop-color="#d58aff"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="2" y1="2" x2="62" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7de9ff" stop-opacity=".75"/>
+      <stop offset=".5" stop-color="#8a72ee" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#c57aff" stop-opacity=".65"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="url(#surface)" stroke="url(#edge)" stroke-width="1.5"/>
+  <path d="M9 23 14 44 22 30 29 44 34 23" stroke="#f3f7ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M44 23V44H55" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m52 7 1.5 3.5L57 12l-3.5 1.5L52 17l-1.5-3.5L47 12l3.5-1.5Z" fill="#85eaff"/>
+</svg>
