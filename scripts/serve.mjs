@@ -27,7 +27,7 @@ http
     const file = path.resolve(root, "." + url);
     if (
       !file.startsWith(root + path.sep) ||
-      !/^\/(index\.html|style\.css|robots\.txt|sitemap\.xml|img\/[^/]+|js\/[^/]+)$/.test(
+      !/^\/(index\.html|(?:style|cosmos)\.css|robots\.txt|sitemap\.xml|img\/(?:projects\/|technologies\/)?[^/]+|js\/[^/]+)$/.test(
         url,
       ) ||
       !fs.existsSync(file)

@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#111815" />
+    <meta name="theme-color" content="#06091a" />
     <title>Washington Lourenço — CEO, Founder & Tecnologia</title>
     <meta
       name="description"
@@ -29,11 +29,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="preload" as="image" href="img/washington-lourenco.jpeg" />
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="cosmos.css" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -59,8 +60,15 @@
     </script>
     <script src="js/content.js" defer></script>
     <script src="js/app.js" defer></script>
+    <script src="js/cosmos.js" defer></script>
   </head>
-  <body>
+  <body data-motion="running">
+    <div class="space-background" aria-hidden="true">
+      <div class="nebula nebula-violet"></div>
+      <div class="nebula nebula-cyan"></div>
+      <canvas id="starfield"></canvas>
+    </div>
+    <div class="reading-progress" aria-hidden="true"></div>
     <a class="skip-link" href="#main" data-i18n="skip">Pular para o conteúdo</a>
     <header class="site-header">
       <div class="shell header-inner">
@@ -71,9 +79,21 @@
           <a href="#about" data-i18n="navAbout">Visão</a
           ><a href="#experience" data-i18n="navExperience">Experiência</a
           ><a href="#work" data-i18n="navWork">Projetos</a
+          ><a href="#formation" data-i18n="navFormation">Formações</a
           ><a href="#contact" data-i18n="navContact">Contato</a>
         </nav>
         <div class="header-actions">
+          <button
+            id="motion-toggle"
+            class="motion-toggle"
+            aria-pressed="false"
+            aria-label="Pausar efeitos"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="8" />
+              <path d="M9 8v8M15 8v8" /></svg
+            ><span class="motion-label">Pausar efeitos</span>
+          </button>
           <label class="language-control"
             ><span class="sr-only" data-i18n="language">Idioma</span
             ><select id="language">
@@ -101,6 +121,7 @@
         <a href="#about" data-i18n="navAbout">Visão</a
         ><a href="#experience" data-i18n="navExperience">Experiência</a
         ><a href="#work" data-i18n="navWork">Projetos</a
+        ><a href="#formation" data-i18n="navFormation">Formações</a
         ><a href="#contact" data-i18n="navContact">Contato</a>
       </nav>
     </header>
@@ -133,22 +154,33 @@
             ><span data-i18n="location">Caruaru, Pernambuco · Brasil</span>
           </div>
         </div>
-        <figure class="hero-portrait">
-          <img
-            src="img/washington-lourenco.jpeg"
-            alt="Washington Lourenço"
-            width="1086"
-            height="1448"
-            fetchpriority="high"
-          />
-          <figcaption>
-            <span class="portrait-label" data-i18n="portraitLabel"
-              >Da estratégia à entrega.</span
-            ><span class="portrait-caption" data-i18n="portraitCaption"
-              >Tecnologia com propósito de negócio.</span
-            >
-          </figcaption>
-        </figure>
+        <div class="orbital-stage">
+          <div class="planet-aura" aria-hidden="true"></div>
+          <div class="orbit orbit-outer" aria-hidden="true"><span></span></div>
+          <div class="orbit orbit-inner" aria-hidden="true"><span></span></div>
+          <span class="orbital-coordinate" aria-hidden="true"
+            >VISION / BUILD / SHIP</span
+          >
+          <figure class="hero-portrait">
+            <img
+              src="img/washington-lourenco.jpeg"
+              alt="Washington Lourenço"
+              width="1086"
+              height="1448"
+              fetchpriority="high"
+            />
+            <figcaption>
+              <span class="portrait-label" data-i18n="portraitLabel"
+                >Da estratégia à entrega.</span
+              ><span class="portrait-caption" data-i18n="portraitCaption"
+                >Tecnologia com propósito de negócio.</span
+              >
+            </figcaption>
+          </figure>
+          <span class="orbital-signature" aria-hidden="true"
+            >WL — DIGITAL EXPLORER</span
+          >
+        </div>
       </section>
       <div class="role-band">
         <div class="shell role-band-inner">
@@ -371,27 +403,37 @@
               Conhecer o projeto
             </button>
           </div>
-          <div class="cls-visual">
-            <div class="visual-topline">
-              <span data-i18n="integratedManagement">Gestão integrada</span
-              ><span class="visual-symbol" aria-hidden="true">✳</span>
-            </div>
-            <div class="system-core">
-              <span>CLS</span
-              ><small data-i18n="systemCore"
-                >Pessoas. Processos. Informação.</small
+          <figure class="project-showcase showcase-cls">
+            <div class="showcase-brand">
+              <img
+                src="img/projects/cls-logo.png"
+                width="160"
+                height="100"
+                alt="CLS — Construções, Locações e Serviços"
+                loading="lazy"
+              /><span class="media-label" data-i18n="realInterface"
+                >Interface do projeto</span
               >
             </div>
-            <div class="system-modules">
-              <span data-i18n="tasks">Tarefas</span
-              ><span data-i18n="fleet">Frota & rastreio</span
-              ><span data-i18n="finance">Financeiro</span
-              ><span data-i18n="timeTracking">Ponto digital</span>
-            </div>
-            <span class="visual-caption" data-i18n="conceptView"
-              >Visão das áreas contempladas pela solução</span
+            <button
+              class="screen-button"
+              data-project="cls"
+              aria-label="Ver projeto CLS"
             >
-          </div>
+              <span class="screen-chrome" aria-hidden="true"
+                ><i></i><i></i><i></i><span>CLS / PORTAL</span></span
+              ><img
+                src="img/projects/cls-portal.png"
+                width="974"
+                height="818"
+                alt="Tela de solicitação de acesso ao portal CLS, com formulário vazio"
+                loading="lazy"
+              />
+            </button>
+            <figcaption data-i18n="clsImageCaption">
+              Tela de acesso do portal CLS.
+            </figcaption>
+          </figure>
         </article>
         <div class="case-pair">
           <article class="case-secondary">
@@ -401,9 +443,35 @@
                 >Projeto corporativo</span
               >
             </div>
-            <div class="agr-visual" aria-hidden="true">
-              <span>AGR</span><span class="agr-cross">+</span><span>FARMA</span>
-            </div>
+            <figure class="project-showcase showcase-compact showcase-agr">
+              <div class="showcase-brand">
+                <img
+                  src="img/projects/agr-logo.png"
+                  width="135"
+                  height="90"
+                  alt="AGR FARMA"
+                  loading="lazy"
+                /><span class="media-label" data-i18n="realInterface"
+                  >Interface do projeto</span
+                >
+              </div>
+              <button
+                class="screen-button"
+                data-project="agr-farma"
+                aria-label="Ver projeto AGR FARMA"
+              >
+                <img
+                  src="img/projects/agr-interface.jpg"
+                  width="1280"
+                  height="800"
+                  alt="Painel do sistema AGR FARMA na documentação de uso"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption data-i18n="agrImageCaption">
+                Painel do sistema, capturado no guia de uso.
+              </figcaption>
+            </figure>
             <h3 data-i18n="agrTitle">
               Áreas conectadas.<br />Gestão com contexto.
             </h3>
@@ -426,9 +494,35 @@
                 >Em desenvolvimento</span
               >
             </div>
-            <div class="vem-visual" aria-hidden="true">
-              <span class="vem-orbit"></span><strong>vem<br />comigo.</strong>
-            </div>
+            <figure class="project-showcase showcase-compact showcase-vem">
+              <div class="showcase-brand">
+                <img
+                  src="img/projects/vem-comigo-logo.png"
+                  width="66"
+                  height="66"
+                  alt="Vem Comigo"
+                  loading="lazy"
+                /><span class="media-label" data-i18n="productPrototype"
+                  >Protótipo do produto</span
+                >
+              </div>
+              <button
+                class="screen-button"
+                data-project="vem-comigo"
+                aria-label="Ver projeto Vem Comigo"
+              >
+                <img
+                  src="img/projects/vem-comigo-preview.png"
+                  width="1920"
+                  height="1080"
+                  alt="Apresentação original do protótipo Vem Comigo, com as telas do aplicativo"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption data-i18n="vemImageCaption">
+                Telas demonstrativas do protótipo em desenvolvimento.
+              </figcaption>
+            </figure>
             <h3 data-i18n="vemTitle">
               Um produto para<br />aproximar pessoas.
             </h3>
@@ -584,7 +678,7 @@
           >
         </div>
       </section>
-      <section id="formation" class="section shell">
+      <section id="expertise" class="section shell">
         <div class="expertise-grid">
           <div>
             <p class="eyebrow" data-i18n="expertiseEyebrow">
@@ -595,6 +689,98 @@
               Ferramentas que utilizo para transformar requisitos em aplicações,
               integrações e rotinas de trabalho.
             </p>
+            <ul class="technology-orbit" aria-label="Linguagens e tecnologias">
+              <li>
+                <img
+                  src="img/technologies/javascript.svg"
+                  width="36"
+                  height="36"
+                  alt=""
+                  loading="lazy"
+                /><span>JavaScript</span>
+              </li>
+              <li>
+                <img
+                  src="img/technologies/typescript.svg"
+                  width="36"
+                  height="36"
+                  alt=""
+                  loading="lazy"
+                /><span>TypeScript</span>
+              </li>
+              <li>
+                <img
+                  src="img/technologies/react.svg"
+                  width="36"
+                  height="36"
+                  alt=""
+                  loading="lazy"
+                /><span>React</span>
+              </li>
+              <li>
+                <img
+                  src="img/technologies/nodejs.svg"
+                  width="36"
+                  height="36"
+                  alt=""
+                  loading="lazy"
+                /><span>Node.js</span>
+              </li>
+              <li>
+                <img
+                  src="img/technologies/html5.svg"
+                  width="36"
+                  height="36"
+                  alt=""
+                  loading="lazy"
+                /><span>HTML5</span>
+              </li>
+              <li>
+                <img
+                  src="img/technologies/css3.svg"
+                  width="36"
+                  height="36"
+                  alt=""
+                  loading="lazy"
+                /><span>CSS3</span>
+              </li>
+              <li>
+                <img
+                  src="img/technologies/php.svg"
+                  width="36"
+                  height="36"
+                  alt=""
+                  loading="lazy"
+                /><span>PHP</span>
+              </li>
+              <li>
+                <img
+                  src="img/technologies/postgresql.svg"
+                  width="36"
+                  height="36"
+                  alt=""
+                  loading="lazy"
+                /><span>PostgreSQL</span>
+              </li>
+              <li>
+                <img
+                  src="img/technologies/python.svg"
+                  width="36"
+                  height="36"
+                  alt=""
+                  loading="lazy"
+                /><span>Python</span>
+              </li>
+              <li>
+                <img
+                  src="img/technologies/git.svg"
+                  width="36"
+                  height="36"
+                  alt=""
+                  loading="lazy"
+                /><span>Git</span>
+              </li>
+            </ul>
             <div class="tech-groups">
               <div>
                 <h3 data-i18n="techFrontend">Interfaces</h3>
@@ -613,31 +799,73 @@
               </div>
             </div>
           </div>
-          <div class="education-panel">
-            <p class="eyebrow" data-i18n="education">
-              Formação & desenvolvimento
-            </p>
-            <h3 data-i18n="degree">Análise e Desenvolvimento de Sistemas</h3>
-            <p>
-              UniFavip Wyden
-              <span class="meta" data-i18n="degreePeriod">· Em formação</span>
-            </p>
-            <div class="education-item">
-              <h4>Santander Open Academy</h4>
-              <p data-i18n="santander">
-                Liderança, comunicação, pensamento crítico, gestão de projetos e
-                métodos ágeis.
+        </div>
+      </section>
+      <section id="formation" class="section education-section">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow" data-i18n="educationEyebrow">
+                Aprendizado contínuo
               </p>
+              <h2 data-i18n="educationTitle">
+                Formação que sustenta<br />o que construo.
+              </h2>
             </div>
-            <div class="education-item">
-              <h4>SENAI Aripuanã</h4>
-              <p data-i18n="senai">
-                Informática, redes, hardware, administração, RH e Excel.
-              </p>
-            </div>
-            <div class="education-item">
-              <h4>Curso em Vídeo</h4>
-              <p data-i18n="videoCourse">HTML5 e CSS3 · Módulo 1.</p>
+            <p class="muted" data-i18n="educationIntro">
+              Tecnologia, liderança e gestão: conhecimentos que conecto à
+              prática no desenvolvimento de produtos e sistemas.
+            </p>
+          </div>
+          <div class="education-layout">
+            <article class="degree-card">
+              <span class="education-symbol" aria-hidden="true">◈</span>
+              <p class="eyebrow" data-i18n="academic">Graduação</p>
+              <h3 data-i18n="degree">Análise e Desenvolvimento de Sistemas</h3>
+              <p class="institution">UniFavip Wyden</p>
+              <span class="pill" data-i18n="degreePeriod"
+                >Em andamento · 2025–2027</span
+              >
+            </article>
+            <div class="course-grid">
+              <article class="course-card">
+                <p class="eyebrow" data-i18n="training">
+                  Formação complementar
+                </p>
+                <h3>Santander Open Academy</h3>
+                <ul>
+                  <li data-i18n="digitalLeadership">
+                    Liderança para um Mundo Digital
+                  </li>
+                  <li data-i18n="communicationCourse">Comunicação Efetiva</li>
+                  <li data-i18n="leadershipCourse">Liderança</li>
+                  <li data-i18n="criticalThinking">
+                    Pensamento Crítico & Resolução de Problemas
+                  </li>
+                  <li data-i18n="agileCourse">
+                    Gestão de Projetos e Fundamentos de Métodos Agile
+                  </li>
+                </ul>
+              </article>
+              <article class="course-card">
+                <h3>SENAI Aripuanã</h3>
+                <ul>
+                  <li data-i18n="senaiComputing">
+                    Operador de Computador, Redes, Hardware e Informática
+                    Industrial
+                  </li>
+                  <li data-i18n="senaiManagement">Administração e RH · 160h</li>
+                  <li data-i18n="senaiExcel">
+                    Excel Intermediário Especializado
+                  </li>
+                </ul>
+              </article>
+              <article class="course-card">
+                <h3>Curso em Vídeo</h3>
+                <ul>
+                  <li data-i18n="videoCourse">HTML5 e CSS3 · Módulo 1</li>
+                </ul>
+              </article>
             </div>
           </div>
         </div>

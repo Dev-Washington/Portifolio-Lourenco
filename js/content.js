@@ -1,4 +1,3 @@
-/* Public project summaries and interface translations. No internal systems or credentials. */
 window.PORTFOLIO_CONTENT = {
   translations: {
     pt: {
@@ -8,7 +7,7 @@ window.PORTFOLIO_CONTENT = {
       navWork: "Projetos",
       navContact: "Contato",
       language: "Idioma",
-      heroEyebrow: "Liderança, produto & desenvolvimento",
+      heroEyebrow: "CEO & Founder · Diretor de Tecnologia",
       heroStatement: "Visão de negócio.<br>Execução em tecnologia.",
       heroDescription:
         "Construo produtos digitais e sistemas que conectam pessoas, simplificam operações e transformam ideias em entregas.",
@@ -116,11 +115,11 @@ window.PORTFOLIO_CONTENT = {
       techTools: "Ferramentas & automação",
       education: "Formação & desenvolvimento",
       degree: "Análise e Desenvolvimento de Sistemas",
-      degreePeriod: "· Em formação",
+      degreePeriod: "Em andamento · 2025–2027",
       santander:
         "Liderança, comunicação, pensamento crítico, gestão de projetos e métodos ágeis.",
       senai: "Informática, redes, hardware, administração, RH e Excel.",
-      videoCourse: "HTML5 e CSS3 · Módulo 1.",
+      videoCourse: "HTML5 e CSS3 · Módulo 1",
       contactEyebrow: "Conexões profissionais",
       contactTitle: "Boas conversas.<br>Novas possibilidades.",
       copyEmail: "Copiar e-mail",
@@ -141,6 +140,31 @@ window.PORTFOLIO_CONTENT = {
       category_development: "Em desenvolvimento",
       category_prototype: "Protótipo / demonstração",
       category_web: "Web & ferramentas",
+      realInterface: "Interface do projeto",
+      productPrototype: "Protótipo do produto",
+      clsImageCaption: "Tela de acesso do portal CLS.",
+      agrImageCaption: "Painel do sistema, capturado no guia de uso.",
+      vemImageCaption: "Telas demonstrativas do protótipo em desenvolvimento.",
+      pauseMotion: "Pausar efeitos",
+      resumeMotion: "Ativar efeitos",
+      fullImage: "Ver imagem original",
+      projectImage: "Imagem do projeto",
+      navFormation: "Formações",
+      educationEyebrow: "Aprendizado contínuo",
+      educationTitle: "Formação que sustenta<br>o que construo.",
+      educationIntro:
+        "Tecnologia, liderança e gestão: conhecimentos que conecto à prática no desenvolvimento de produtos e sistemas.",
+      academic: "Graduação",
+      training: "Formação complementar",
+      senaiComputing:
+        "Operador de Computador, Redes, Hardware e Informática Industrial",
+      senaiManagement: "Administração e RH · 160h",
+      senaiExcel: "Excel Intermediário Especializado",
+      digitalLeadership: "Liderança para um Mundo Digital",
+      communicationCourse: "Comunicação Efetiva",
+      leadershipCourse: "Liderança",
+      criticalThinking: "Pensamento Crítico & Resolução de Problemas",
+      agileCourse: "Gestão de Projetos e Fundamentos de Métodos Agile",
     },
     en: {
       skip: "Skip to content",
@@ -149,7 +173,7 @@ window.PORTFOLIO_CONTENT = {
       navWork: "Projects",
       navContact: "Contact",
       language: "Language",
-      heroEyebrow: "Leadership, product & development",
+      heroEyebrow: "CEO & Founder · Technology Director",
       heroStatement: "Business perspective.<br>Technical execution.",
       heroDescription:
         "I build digital products and systems that connect people, simplify operations and turn ideas into working solutions.",
@@ -255,11 +279,11 @@ window.PORTFOLIO_CONTENT = {
       techTools: "Tools & automation",
       education: "Education & development",
       degree: "Systems Analysis and Development",
-      degreePeriod: "· In progress",
+      degreePeriod: "In progress · 2025–2027",
       santander:
         "Leadership, communication, critical thinking, project management and agile methods.",
       senai: "Computing, networks, hardware, administration, HR and Excel.",
-      videoCourse: "HTML5 and CSS3 · Module 1.",
+      videoCourse: "HTML5 and CSS3 · Module 1",
       contactEyebrow: "Professional connections",
       contactTitle: "Good conversations.<br>New possibilities.",
       copyEmail: "Copy email",
@@ -280,6 +304,32 @@ window.PORTFOLIO_CONTENT = {
       category_development: "In development",
       category_prototype: "Prototype / demo",
       category_web: "Web & tools",
+      realInterface: "Project interface",
+      productPrototype: "Product prototype",
+      clsImageCaption: "CLS portal access screen.",
+      agrImageCaption: "System dashboard captured in the user guide.",
+      vemImageCaption:
+        "Demonstration screens from the prototype in development.",
+      pauseMotion: "Pause effects",
+      resumeMotion: "Enable effects",
+      fullImage: "View original image",
+      projectImage: "Project image",
+      navFormation: "Education",
+      educationEyebrow: "Continuous learning",
+      educationTitle: "The foundation behind<br>what I build.",
+      educationIntro:
+        "Technology, leadership and management: knowledge I put into practice when developing products and systems.",
+      academic: "Undergraduate studies",
+      training: "Additional training",
+      senaiComputing:
+        "Computer Operation, Networks, Hardware and Industrial Computing",
+      senaiManagement: "Administration and HR · 160h",
+      senaiExcel: "Specialized Intermediate Excel",
+      digitalLeadership: "Leadership for a Digital World",
+      communicationCourse: "Effective Communication",
+      leadershipCourse: "Leadership",
+      criticalThinking: "Critical Thinking & Problem Solving",
+      agileCourse: "Project Management and Agile Methods Fundamentals",
     },
     es: {
       skip: "Ir al contenido",
@@ -288,7 +338,7 @@ window.PORTFOLIO_CONTENT = {
       navWork: "Proyectos",
       navContact: "Contacto",
       language: "Idioma",
-      heroEyebrow: "Liderazgo, producto y desarrollo",
+      heroEyebrow: "CEO & Founder · Director de Tecnología",
       heroStatement: "Visión de negocio.<br>Ejecución en tecnología.",
       heroDescription:
         "Construyo productos digitales y sistemas que conectan personas, simplifican operaciones y convierten ideas en soluciones.",
@@ -396,11 +446,11 @@ window.PORTFOLIO_CONTENT = {
       techTools: "Herramientas y automatización",
       education: "Formación y desarrollo",
       degree: "Análisis y Desarrollo de Sistemas",
-      degreePeriod: "· En curso",
+      degreePeriod: "En curso · 2025–2027",
       santander:
         "Liderazgo, comunicación, pensamiento crítico, gestión de proyectos y métodos ágiles.",
       senai: "Informática, redes, hardware, administración, RR. HH. y Excel.",
-      videoCourse: "HTML5 y CSS3 · Módulo 1.",
+      videoCourse: "HTML5 y CSS3 · Módulo 1",
       contactEyebrow: "Conexiones profesionales",
       contactTitle: "Buenas conversaciones.<br>Nuevas posibilidades.",
       copyEmail: "Copiar correo",
@@ -421,6 +471,31 @@ window.PORTFOLIO_CONTENT = {
       category_development: "En desarrollo",
       category_prototype: "Prototipo / demostración",
       category_web: "Web y herramientas",
+      realInterface: "Interfaz del proyecto",
+      productPrototype: "Prototipo del producto",
+      clsImageCaption: "Pantalla de acceso al portal CLS.",
+      agrImageCaption: "Panel del sistema capturado en la guía de uso.",
+      vemImageCaption: "Pantallas demostrativas del prototipo en desarrollo.",
+      pauseMotion: "Pausar efectos",
+      resumeMotion: "Activar efectos",
+      fullImage: "Ver imagen original",
+      projectImage: "Imagen del proyecto",
+      navFormation: "Formación",
+      educationEyebrow: "Aprendizaje continuo",
+      educationTitle: "La formación detrás<br>de lo que construyo.",
+      educationIntro:
+        "Tecnología, liderazgo y gestión: conocimientos que aplico al desarrollo de productos y sistemas.",
+      academic: "Estudios superiores",
+      training: "Formación complementaria",
+      senaiComputing:
+        "Operación de Computadoras, Redes, Hardware e Informática Industrial",
+      senaiManagement: "Administración y RR. HH. · 160h",
+      senaiExcel: "Excel Intermedio Especializado",
+      digitalLeadership: "Liderazgo para un Mundo Digital",
+      communicationCourse: "Comunicación Efectiva",
+      leadershipCourse: "Liderazgo",
+      criticalThinking: "Pensamiento Crítico y Resolución de Problemas",
+      agileCourse: "Gestión de Proyectos y Fundamentos de Métodos Agile",
     },
   },
   projects: [
@@ -448,6 +523,11 @@ window.PORTFOLIO_CONTENT = {
           "Sistema que reúne tareas, responsables, prioridades y plazos, junto a gestión de flota, rastreo de vehículos e historial de trayectos.",
         role: "Desarrollo e implantación, análisis de necesidades y colaboración con gestores y equipos desde la dirección de tecnología de Grupo Roque.",
       },
+      media: {
+        logo: "img/projects/cls-logo.png",
+        image: "img/projects/cls-portal.png",
+        caption: "clsImageCaption",
+      },
     },
     {
       id: "ponto-digital-cls",
@@ -472,6 +552,9 @@ window.PORTFOLIO_CONTENT = {
         description:
           "Solución en operación para registrar la jornada de los colaboradores, complementando el sistema de CLS.",
         role: "Desarrollo de la solución como parte de las entregas de tecnología para CLS.",
+      },
+      media: {
+        logo: "img/projects/cls-logo.png",
       },
     },
     {
@@ -498,6 +581,11 @@ window.PORTFOLIO_CONTENT = {
           "Compras, inventario por lote y caducidad, ventas, finanzas y procesos fiscales en un mismo sistema.",
         role: "Desarrollo, evolución y análisis de requisitos junto al negocio.",
       },
+      media: {
+        logo: "img/projects/agr-logo.png",
+        image: "img/projects/agr-interface.jpg",
+        caption: "agrImageCaption",
+      },
     },
     {
       id: "alx",
@@ -523,30 +611,36 @@ window.PORTFOLIO_CONTENT = {
           "Comunicación interna, tareas, documentos y rutinas administrativas, con seguimiento de procesos de contratación.",
         role: "Implantación y evolución del portal.",
       },
+      media: {
+        logo: "img/projects/alx-logo.png",
+      },
     },
     {
       id: "uniserv",
-      category: "corporate",
+      category: "development",
       mark: "UNI",
       tags: ["Portal", "Comunicação"],
       links: [],
       pt: {
-        title: "UNISERV — portal do colaborador",
+        title: "UNISERV — soluções para a cooperativa",
         description:
-          "Portal interno com comunicados, tarefas, calendário e organização de informações dos colaboradores.",
-        role: "desenvolvimento e adaptação da experiência às rotinas da cooperativa.",
+          "Projeto em desenvolvimento, com novas funcionalidades ainda a construir para apoiar as rotinas da cooperativa. A conclusão será atualizada após a entrega.",
+        role: "Planejamento e desenvolvimento de soluções conforme as necessidades da cooperativa.",
       },
       en: {
-        title: "UNISERV — employee portal",
+        title: "UNISERV — solutions for the cooperative",
         description:
-          "An internal portal with announcements, tasks, a calendar and employee-information organization.",
-        role: "developing and adapting the experience to the cooperative's workflows.",
+          "A project in development, with new features still to be built to support the cooperative’s workflows. Completion will be updated after delivery.",
+        role: "Planning and developing solutions based on the cooperative’s needs.",
       },
       es: {
-        title: "UNISERV — portal del colaborador",
+        title: "UNISERV — soluciones para la cooperativa",
         description:
-          "Portal interno con comunicados, tareas, calendario e información para los colaboradores.",
-        role: "Desarrollo y adaptación a las rutinas de la cooperativa.",
+          "Proyecto en desarrollo, con nuevas funcionalidades aún por construir para apoyar las rutinas de la cooperativa. Se actualizará su conclusión tras la entrega.",
+        role: "Planificación y desarrollo de soluciones según las necesidades de la cooperativa.",
+      },
+      media: {
+        logo: "img/projects/uniserv-logo.png",
       },
     },
     {
@@ -572,6 +666,9 @@ window.PORTFOLIO_CONTENT = {
         description:
           "Plataforma de documentos, herramientas y rutinas operativas, incluyendo generación de documentos administrativos.",
         role: "Desarrollo de la plataforma y automatización de actividades manuales.",
+      },
+      media: {
+        logo: "img/logo-livehsop.PNG",
       },
     },
     {
@@ -603,6 +700,9 @@ window.PORTFOLIO_CONTENT = {
           "Interfaces para logística, flota, mantenimiento, rutas, materiales, clientes y comunicación.",
         role: "Desarrollo del front-end y organización de la experiencia de uso.",
       },
+      media: {
+        image: "img/ecotra.jpg",
+      },
     },
     {
       id: "studio-senior",
@@ -627,6 +727,9 @@ window.PORTFOLIO_CONTENT = {
         description:
           "Experiencia de reservas para barbería, servicios, horarios disponibles y consulta de citas.",
         role: "Desarrollo de interfaces e integración de las reglas de disponibilidad.",
+      },
+      media: {
+        logo: "img/projects/studio-senior-logo.png",
       },
     },
     {
@@ -683,6 +786,9 @@ window.PORTFOLIO_CONTENT = {
           "Sistema de reservas, clientes, servicios y seguimiento financiero.",
         role: "Desarrollo web con HTML, CSS, JavaScript, PHP y MySQL.",
       },
+      media: {
+        image: "img/bar-control.png",
+      },
     },
     {
       id: "vem-comigo",
@@ -708,6 +814,11 @@ window.PORTFOLIO_CONTENT = {
           "Producto en desarrollo centrado en deporte, comunidad y encuentros deportivos.",
         role: "CEO y fundador: visión de producto, prioridades, coordinación del desarrollo y participación técnica.",
       },
+      media: {
+        logo: "img/projects/vem-comigo-logo.png",
+        image: "img/projects/vem-comigo-preview.png",
+        caption: "vemImageCaption",
+      },
     },
     {
       id: "vem-gestao",
@@ -732,6 +843,9 @@ window.PORTFOLIO_CONTENT = {
         description:
           "Sistema en desarrollo para la gestión interna y la organización del equipo de Vem Comigo.",
         role: "Definición de flujos y desarrollo de la plataforma.",
+      },
+      media: {
+        logo: "img/projects/vem-comigo-logo.png",
       },
     },
     {
@@ -889,6 +1003,10 @@ window.PORTFOLIO_CONTENT = {
         description: "Sitio corporativo y blog en portugués, español e inglés.",
         role: "Desarrollo front-end, diseño adaptable y navegación entre idiomas.",
       },
+      media: {
+        logo: "img/logo-livehsop.PNG",
+        image: "img/liveshop-turbo.png",
+      },
     },
     {
       id: "portfolio",
@@ -948,6 +1066,9 @@ window.PORTFOLIO_CONTENT = {
         role: "Desarrollo de funcionalidades e interfaces para la gestión comercial.",
       },
       links: [],
+      media: {
+        image: "img/megasis.jpg",
+      },
     },
     {
       id: "alv4-tech",
@@ -971,6 +1092,9 @@ window.PORTFOLIO_CONTENT = {
         role: "Desarrollo web para organizar los procesos del negocio.",
       },
       links: [],
+      media: {
+        image: "img/alvatech.png",
+      },
     },
     {
       id: "uniresumo",
@@ -996,6 +1120,9 @@ window.PORTFOLIO_CONTENT = {
         role: "Concepción y desarrollo de la organización de contenidos. Proyecto demostrativo sin atribuir resultados clínicos.",
       },
       links: [],
+      media: {
+        image: "img/uniresumo.jpg",
+      },
     },
   ],
 };

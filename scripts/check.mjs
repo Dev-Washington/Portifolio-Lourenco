@@ -62,3 +62,9 @@ JSON.parse(
 console.log(
   `Passed: assets, anchors, featured cases, ${projects.length} project records, three languages, metadata and public-content checks.`,
 );
+
+assert.equal(projects.find((p) => p.id === "uniserv").category, "development");
+for (const p of projects)
+  for (const key of ["logo", "image"])
+    if (p.media?.[key])
+      assert(fs.existsSync(p.media[key]), "Missing media: " + p.media[key]);
