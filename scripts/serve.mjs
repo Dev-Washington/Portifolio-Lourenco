@@ -24,7 +24,12 @@ http
       res.writeHead(400).end();
       return;
     }
-    if (url === "/") url = "/index.html";
+    if (url === "/linkedin/") {
+      const search = new URL(req.url, "http://localhost").search;
+      res.writeHead(308, { Location: `/linkedin${search}` }).end();
+      return;
+    }
+    if (url === "/" || url === "/linkedin") url = "/index.html";
     const file = path.resolve(root, "." + url);
     if (
       !file.startsWith(root + path.sep) ||
