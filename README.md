@@ -35,7 +35,7 @@ A branch `main` mantém a integração existente com a Vercel. Antes de publicar
 
 ## Estatísticas de acesso
 
-O código integra o Vercel Web Analytics pelo arquivo `js/analytics.js`. A coleta só é iniciada no domínio de produção; desenvolvimento local e URLs de prévia não enviam visitas. É necessário habilitar **Web Analytics** no painel do projeto e fazer uma nova publicação após a ativação para disponibilizar as rotas de coleta.
+O código integra o Vercel Web Analytics pelo arquivo `js/analytics.js`. A coleta só é iniciada no domínio de produção; desenvolvimento local e URLs de prévia não enviam visitas. **Web Analytics foi habilitado em 10/12/2026 no plano Hobby**, com 50.000 eventos por mês e 30 dias de histórico disponíveis no momento da ativação. Uma nova publicação após a ativação disponibiliza as rotas de coleta. Se o recurso for desativado futuramente, habilite-o novamente no painel e publique o projeto outra vez.
 
 **Painel privado:** https://vercel.com/dev-washingtons-projects/portifolio-lourenco/analytics
 
