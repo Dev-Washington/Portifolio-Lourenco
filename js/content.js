@@ -24,7 +24,7 @@ window.PORTFOLIO_CONTENT = {
       aboutTitle:
         "A tecnologia faz sentido quando melhora o trabalho de alguém.",
       aboutText:
-        "Atuo entre a visão do negócio e a construção da solução. Como CEO e fundador da Vem Comigo e da LRX TECH e Diretor de Tecnologia no Grupo Roque, conecto prioridades, pessoas e desenvolvimento para tirar projetos do papel e acompanhar seu uso na operação.",
+        "Atuo entre a visão do negócio e a construção da solução. Como CEO e fundador da Vem Comigo e da LRX TECNOLOGY e Diretor de Tecnologia no Grupo Roque, conecto prioridades, pessoas e desenvolvimento para tirar projetos do papel e acompanhar seu uso na operação.",
       aboutText2:
         "Minha base vem do suporte, da análise de dados e do desenvolvimento de sistemas. Essa trajetória me permite olhar para a experiência de quem usa e para o que precisa funcionar por trás dela.",
       practice1Title: "Direção de produto",
@@ -42,7 +42,7 @@ window.PORTFOLIO_CONTENT = {
         "Do suporte à construção de produtos, uma trajetória próxima das pessoas e dos processos.",
       currentRole: "Atuação atual",
       lrxExperience:
-        "À frente da LRX TECH, conecto visão de negócio e execução técnica. Atuo na definição de prioridades, na construção de produtos e na estruturação da empresa, com participação prática no desenvolvimento de soluções tecnológicas.",
+        "À frente da LRX TECNOLOGY, conecto visão de negócio e execução técnica. Atuo na definição de prioridades, na construção de produtos e na estruturação da empresa, com participação prática no desenvolvimento de soluções tecnológicas.",
       lrxPeriod: "Novembro de 2026 — atual",
       vemExperience:
         "Definição da visão do produto, prioridades e organização do desenvolvimento de uma plataforma esportiva e social. Participação técnica na experiência digital e nas ferramentas de gestão da equipe.",
@@ -203,7 +203,7 @@ window.PORTFOLIO_CONTENT = {
       aboutSide: "Business + technology",
       aboutTitle: "Technology matters when it makes someone’s work better.",
       aboutText:
-        "I work between business vision and software delivery. As CEO and founder of Vem Comigo and LRX TECH and Technology Director at Grupo Roque, I connect priorities, people and development to take projects into everyday use.",
+        "I work between business vision and software delivery. As CEO and founder of Vem Comigo and LRX TECNOLOGY and Technology Director at Grupo Roque, I connect priorities, people and development to take projects into everyday use.",
       aboutText2:
         "My background spans technical support, data analysis and software development. It helps me consider both the user experience and the systems that make it work.",
       practice1Title: "Product direction",
@@ -221,7 +221,7 @@ window.PORTFOLIO_CONTENT = {
         "From technical support to product development, a journey close to people and processes.",
       currentRole: "Current role",
       lrxExperience:
-        "At LRX TECH, I connect business vision with technical execution. I work on setting priorities, building products and developing the company, with hands-on involvement in software development.",
+        "At LRX TECNOLOGY, I connect business vision with technical execution. I work on setting priorities, building products and developing the company, with hands-on involvement in software development.",
       lrxPeriod: "November 2026 — present",
       vemExperience:
         "Defining product vision, priorities and development planning for a sports and social platform. Technical participation in the digital experience and internal team-management tools.",
@@ -386,7 +386,7 @@ window.PORTFOLIO_CONTENT = {
       aboutTitle:
         "La tecnología tiene sentido cuando mejora el trabajo de alguien.",
       aboutText:
-        "Trabajo entre la visión del negocio y la construcción de soluciones. Como CEO y fundador de Vem Comigo y LRX TECH y Director de Tecnología de Grupo Roque, conecto prioridades, personas y desarrollo para llevar los proyectos a la operación.",
+        "Trabajo entre la visión del negocio y la construcción de soluciones. Como CEO y fundador de Vem Comigo y LRX TECNOLOGY y Director de Tecnología de Grupo Roque, conecto prioridades, personas y desarrollo para llevar los proyectos a la operación.",
       aboutText2:
         "Mi experiencia incluye soporte técnico, análisis de datos y desarrollo de sistemas. Esa trayectoria me permite considerar tanto la experiencia del usuario como lo que debe funcionar detrás de ella.",
       practice1Title: "Dirección de producto",
@@ -404,7 +404,7 @@ window.PORTFOLIO_CONTENT = {
         "Del soporte al desarrollo de productos, una trayectoria cercana a las personas y los procesos.",
       currentRole: "Cargo actual",
       lrxExperience:
-        "Al frente de LRX TECH, conecto la visión de negocio con la ejecución técnica. Trabajo en la definición de prioridades, la construcción de productos y la organización de la empresa, con participación práctica en el desarrollo de soluciones tecnológicas.",
+        "Al frente de LRX TECNOLOGY, conecto la visión de negocio con la ejecución técnica. Trabajo en la definición de prioridades, la construcción de productos y la organización de la empresa, con participación práctica en el desarrollo de soluciones tecnológicas.",
       lrxPeriod: "Noviembre de 2026 — actualidad",
       vemExperience:
         "Definición de la visión del producto, prioridades y organización del desarrollo de una plataforma deportiva y social. Participación técnica en la experiencia digital y las herramientas de gestión del equipo.",
