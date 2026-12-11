@@ -448,7 +448,7 @@ h1 > span {
 .role-band strong {
   color: #fff;
 }
-.role-band-inner > div:nth-child(2) {
+.role-band-inner > div + div {
   border-color: #6e73a655;
 }
 .role-band .meta {

@@ -427,7 +427,8 @@ h1 > span {
 }
 .role-band-inner {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) 1.2fr;
+  gap: 24px;
   align-items: center;
   padding-block: 30px;
 }
@@ -435,9 +436,9 @@ h1 > span {
   display: grid;
   gap: 3px;
 }
-.role-band-inner > div:nth-child(2) {
+.role-band-inner > div + div {
   border-left: 1px solid var(--line);
-  padding-left: 45px;
+  padding-left: 24px;
 }
 .role-band strong {
   font-size: 1.27rem;
@@ -546,6 +547,15 @@ h1 > span {
   letter-spacing: -0.04em;
   margin-top: 10px;
   max-width: 260px;
+}
+.experience-logo {
+  display: block;
+  width: min(100%, 260px);
+  height: auto;
+  margin-top: 20px;
+  border: 1px solid #ffffff24;
+  border-radius: 10px;
+  background: #f7f7f7;
 }
 .experience-row h4 {
   font-size: 1.08rem;
@@ -1267,13 +1277,13 @@ dialog h3 {
     margin-top: 30px;
   }
   .role-band-inner {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .role-band-inner > p {
     display: none;
   }
-  .role-band-inner > div:nth-child(2) {
-    padding-left: 30px;
+  .role-band-inner > div + div {
+    padding-left: 20px;
   }
   .about-grid,
   .section-heading {
@@ -1418,6 +1428,7 @@ dialog h3 {
     font-size: 0.8rem;
   }
   .role-band-inner {
+    grid-template-columns: 1fr;
     padding-block: 23px;
     gap: 16px;
   }
@@ -1427,8 +1438,11 @@ dialog h3 {
   .role-band strong {
     font-size: 1.1rem;
   }
-  .role-band-inner > div:nth-child(2) {
-    padding-left: 18px;
+  .role-band-inner > div + div {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    padding-left: 0;
+    padding-top: 16px;
   }
   .section-kicker {
     margin-bottom: 30px;

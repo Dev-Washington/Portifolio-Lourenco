@@ -1,6 +1,6 @@
 # Washington Lourenço · Portfólio
 
-Portfólio profissional de Washington Lourenço, CEO e fundador do Vem Comigo e Diretor de Tecnologia do Grupo Roque.
+Portfólio profissional de Washington Lourenço, CEO & Founder da Vem Comigo e da LRX TECH e Diretor de Tecnologia no Grupo Roque.
 
 **Site:** https://portifolio-lourenco.vercel.app/
 
